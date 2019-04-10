@@ -8,4 +8,4 @@ vsto运行时安装
 64位操作系统vsto运行时安装位置`C:\Program Files (x86)\Common Files\microsoft shared\VSTO\10.0`，32位操作系统vsto运行时安装位置`C:\Program Files\Common Files\microsoft shared\VSTO\10.0`，32位操作系统注册表项`HKLM\SOFTWARE\Microsoft\VSTO Runtime Setup\`，64位操作系统注册表项`SOFTWARE\Wow6432Node\Microsoft\VSTO Runtime Setup\`，
 
 
-插件安装时会使用VSTOInstaller.exe安装，双击VSTOInstaller.exe可以查看vsto运行时的版本，vsto运行时版本低也会导致插件安装不了
+插件安装时会使用VSTOInstaller.exe安装，双击VSTOInstaller.exe可以查看vsto运行时的版本[](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/2.png?raw=true)，vsto运行时版本低也会导致插件安装不了
