@@ -5,7 +5,13 @@ vsto开发依赖.netframework运行时和vsto运行时，安装vsto插件时要�
 
 vsto运行时安装
 ---
-64位操作系统vsto运行时安装位置`C:\Program Files (x86)\Common Files\microsoft shared\VSTO\10.0`，32位操作系统vsto运行时安装位置`C:\Program Files\Common Files\microsoft shared\VSTO\10.0`，32位操作系统注册表项`HKLM\SOFTWARE\Microsoft\VSTO Runtime Setup\`，64位操作系统注册表项`SOFTWARE\Wow6432Node\Microsoft\VSTO Runtime Setup\`，
+64位操作系统vsto运行时安装位置`C:\Program Files (x86)\Common Files\microsoft shared\VSTO\10.0`，
+
+32位操作系统vsto运行时安装位置`C:\Program Files\Common Files\microsoft shared\VSTO\10.0`，
+
+32位操作系统注册表项`HKLM\SOFTWARE\Microsoft\VSTO Runtime Setup\`，
+
+64位操作系统注册表项`SOFTWARE\Wow6432Node\Microsoft\VSTO Runtime Setup\`，
 
 
 插件安装时会使用VSTOInstaller.exe安装，双击VSTOInstaller.exe可以查看vsto运行时的版本
