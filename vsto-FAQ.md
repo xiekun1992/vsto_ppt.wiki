@@ -17,3 +17,5 @@ ThisAddIn.Timer_Elapsed(): System.InvalidCastException: 无法将类型为“Sys
    在 System.StubHelpers.StubHelpers.GetCOMIPFromRCW(Object objSrc, IntPtr pCPCMD, IntPtr& ppTarget, Boolean& pfNeedsRelease)
    在 Microsoft.Office.Interop.PowerPoint._Application.get_WindowState()
    在 UScienceAddIn.ThisAddIn.Timer_Elapsed(Object sender, ElapsedEventArgs e)
+
+和Office2013的版本有关
