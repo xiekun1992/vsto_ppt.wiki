@@ -7,10 +7,7 @@ vsto插件中获取集合元素下标都是从1开始，从0开始会报错
 
 vsto ppt插入与原始文件一样大小的图片
 ---
-`msPowerPoint.Shape pic;
-
-pic = Sld.Shapes.AddPicture(coverUrl, msOffice.MsoTriState.msoFalse, msOffice.MsoTriState.msoTrue, 0, 0);
-
-pic.ScaleHeight(1f, msOffice.MsoTriState.msoTrue);
-
+`msPowerPoint.Shape pic;  
+pic = Sld.Shapes.AddPicture(coverUrl, msOffice.MsoTriState.msoFalse, msOffice.MsoTriState.msoTrue, 0, 0);  
+pic.ScaleHeight(1f, msOffice.MsoTriState.msoTrue);  
 pic.ScaleWidth(1f, msOffice.MsoTriState.msoTrue);`
