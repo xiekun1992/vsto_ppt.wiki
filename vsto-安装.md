@@ -6,7 +6,15 @@ vsto开发依赖.netframework运行时和vsto运行时，安装vsto插件时要�
 
 vsto插件的安装位置如PPT插件会安装在`C:\Users\用户名\AppData\Local\Apps\2.0`，
 
-同时会写入注册表`HKCU\Software\Microsoft\Office\PowerPoint\Addins\插件名`，`HKCU\Software\Microsoft\VSTA\Solutions\`下有插件的描述信息，`HKCU\Software\Microsoft\VSTO\Security\Inclusion\`下有插件对应的公钥，`HKCU\Software\Microsoft\VSTO\Security\SolutionMetadata\`下有插件的描述信息
+同时会写入注册表
+
+`HKCU\Software\Microsoft\Office\PowerPoint\Addins\插件名`[详情](https://docs.microsoft.com/en-us/visualstudio/vsto/registry-entries-for-vsto-add-ins?view=vs-2019)，
+
+`HKCU\Software\Microsoft\VSTA\Solutions\`下有插件的描述信息，
+
+`HKCU\Software\Microsoft\VSTO\Security\Inclusion\`下有插件对应的公钥，
+
+`HKCU\Software\Microsoft\VSTO\Security\SolutionMetadata\`下有插件的描述信息
 
 
 vsto运行时安装
