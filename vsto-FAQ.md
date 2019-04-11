@@ -18,4 +18,4 @@ ThisAddIn.Timer_Elapsed(): System.InvalidCastException: 无法将类型为“Sys
    在 Microsoft.Office.Interop.PowerPoint._Application.get_WindowState()
    在 UScienceAddIn.ThisAddIn.Timer_Elapsed(Object sender, ElapsedEventArgs e)
 
-和环境有关（可能是因为同时安装了wps），与Office2013的版本无关，已知没有问题的：2013(15.0.4945.1000) 64位、2013(15.0.4420.1017) 64位、
+本人遇到该情况在64位win10教育版上出现，尝试安装64位Office2013解决的
