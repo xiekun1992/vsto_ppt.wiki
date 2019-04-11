@@ -25,3 +25,9 @@ vsto运行时安装
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/2.png?raw=true)
 
 vsto运行时版本低也会导致插件安装不了
+
+通过vsto运行时安装卸载插件
+---
+安装`%programfiles%\Common Files\microsoft shared\VSTO\10.0 /i 插件位置\插件名.vsto`
+
+安装`%programfiles%\Common Files\microsoft shared\VSTO\10.0 /u 插件位置\插件名.vsto`
