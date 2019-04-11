@@ -18,4 +18,4 @@ ThisAddIn.Timer_Elapsed(): System.InvalidCastException: 无法将类型为“Sys
    在 Microsoft.Office.Interop.PowerPoint._Application.get_WindowState()
    在 UScienceAddIn.ThisAddIn.Timer_Elapsed(Object sender, ElapsedEventArgs e)
 
-和Office2013的版本有关
+和Office2013的版本有关，已知没有问题的：2013(15.0.4945.1000) 64位、2013(15.0.4420.1017) 64位、
