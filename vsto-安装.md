@@ -32,7 +32,10 @@ vsto运行时安装
 
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/2.png?raw=true)
 
-vsto运行时版本低也会导致插件安装不了
+vsto运行时版本低也会导致插件安装不了，默认Office安装的时候会自动安装vsto运行时，如图：
+
+![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/6.png?raw=true)
+
 
 通过vsto运行时安装卸载插件
 ---
