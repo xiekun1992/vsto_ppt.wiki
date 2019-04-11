@@ -18,4 +18,4 @@ vsto 部署清单签名的证书或其位置不受信任
    在 Microsoft.Office.Interop.PowerPoint._Application.get_WindowState()
    在 UScienceAddIn.ThisAddIn.Timer_Elapsed(Object sender, ElapsedEventArgs e)`
 
-本人遇到该情况在64位win10教育版上出现，尝试安装64位Office2013解决的
+本人遇到该情况在64位win10教育版上出现，同时电脑上还有wps2019，最后尝试安装64位Office2013解决的
