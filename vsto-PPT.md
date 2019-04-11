@@ -13,3 +13,11 @@ vsto ppt插入与原始文件一样大小的图片
 `pic = Sld.Shapes.AddPicture(coverUrl, msOffice.MsoTriState.msoFalse, msOffice.MsoTriState.msoTrue, 0, 0);`  
 `pic.ScaleHeight(1f, msOffice.MsoTriState.msoTrue);`  
 `pic.ScaleWidth(1f, msOffice.MsoTriState.msoTrue);`
+
+PPT链接外部时有安全提示框
+---
+![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/5.png?raw=true)
+
+ppt超链接指向.bat，.exe之类的文件都会有这种提示，但是类似.txt的不会
+
+[解决办法](https://support.microsoft.com/en-us/help/925757/how-to-enable-or-disable-hyperlink-warning-messages-in-2007-office-pro)
