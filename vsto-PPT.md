@@ -9,10 +9,10 @@ vsto ppt插入与原始文件一样大小的图片
 ---
 默认直接插入图片ppt会对图片进行放大，使用以下方式保持图片尺寸：
 
-`msPowerPoint.Shape pic;`  
-`pic = Sld.Shapes.AddPicture(coverUrl, msOffice.MsoTriState.msoFalse, msOffice.MsoTriState.msoTrue, 0, 0);`  
-`pic.ScaleHeight(1f, msOffice.MsoTriState.msoTrue);`  
-`pic.ScaleWidth(1f, msOffice.MsoTriState.msoTrue);`
+`PowerPoint.Shape pic;`  
+`pic = Sld.Shapes.AddPicture(coverUrl, Office.MsoTriState.msoFalse, Office.MsoTriState.msoTrue, 0, 0);`  
+`pic.ScaleHeight(1f, Office.MsoTriState.msoTrue);`  
+`pic.ScaleWidth(1f, Office.MsoTriState.msoTrue);`
 
 PPT链接外部时有安全提示框
 ---
