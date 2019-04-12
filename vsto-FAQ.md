@@ -1,4 +1,5 @@
 ![](https://raw.githubusercontent.com/xiekun1992/vsto_ppt/master/screenshots/1.png)
+![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/7.png?raw=true)
 
 手动卸载插件，并删除`C:\Users\%用户名%\AppData\Local\Apps\2.0\`文件夹下所有内容，该文件夹为插件安装后所在的位置，卸载后可尝试命令行执行`rundll32 dfshim CleanOnlineAppCache`清除缓存，有时候只执行`rundll32 dfshim CleanOnlineAppCache`也有效
 
