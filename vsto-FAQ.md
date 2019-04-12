@@ -15,6 +15,7 @@
 
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/8.png?raw=true)
+
 原因是指定位置的插件文件被删除了，此时插件在ppt中处于非活动状态，重新安装插件即可
 
 ---
