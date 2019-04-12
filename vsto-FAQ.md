@@ -14,7 +14,10 @@
 如果安装的时候是从vmware的共享文件夹安装，会有这个提示，解决方式是把插件内容拷贝进虚拟机安装即可
 
 ---
+![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/8.png?raw=true)
+原因是指定位置的插件文件被删除了，此时插件在ppt中处于非活动状态，重新安装插件即可
 
+---
 
 `ThisAddIn.Timer_Elapsed(): System.InvalidCastException: 无法将类型为“System.__ComObject”的 COM 对象强制转换为接口类型“Microsoft.Office.Interop.PowerPoint._Application”。此操作失败的原因是对 IID 为“{91493442-5A91-11CF-8700-00AA0060263B}”的接口的 COM 组件调用 QueryInterface 因以下错误而失败: 类型不匹配。 (异常来自 HRESULT:0x8002802A (TYPE_E_WRONGTYPEKIND))。
    在 System.StubHelpers.StubHelpers.GetCOMIPFromRCW(Object objSrc, IntPtr pCPCMD, IntPtr& ppTarget, Boolean& pfNeedsRelease)
