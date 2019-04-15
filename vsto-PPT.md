@@ -14,10 +14,14 @@ vsto ppt插入与原始文件一样大小的图片
 `pic.ScaleHeight(1f, Office.MsoTriState.msoTrue);`  
 `pic.ScaleWidth(1f, Office.MsoTriState.msoTrue);`
 
+vsto中Shape.Tags和Presentation.Tags里面添加的键名在不同Office版本里会被转大写，取出的时候需要ToLower()进行比较
+---
+
+Office低版本如2003、2007、2010中vsto的Shape的Title不能使用，否则插件无法运行
+---
+
 PPT链接外部时有安全提示框
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/5.png?raw=true)
 
-ppt超链接指向.bat，.exe之类的文件都会有这种提示，但是类似.txt的不会
-
-[解决办法](https://support.microsoft.com/en-us/help/925757/how-to-enable-or-disable-hyperlink-warning-messages-in-2007-office-pro)
+ppt超链接指向.bat，.exe之类的文件都会有这种提示，但是类似.txt的不会，[解决办法](https://support.microsoft.com/en-us/help/925757/how-to-enable-or-disable-hyperlink-warning-messages-in-2007-office-pro)
