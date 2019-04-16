@@ -14,7 +14,7 @@ vsto ppt插入与原始文件一样大小的图片
 `pic.ScaleHeight(1f, Office.MsoTriState.msoTrue);`  
 `pic.ScaleWidth(1f, Office.MsoTriState.msoTrue);`
 
-vsto中Shape.Tags和Presentation.Tags里面添加的键名在不同Office版本里会被转大写，取出的时候需要ToLower()进行比较
+vsto中Shape.Tags和Presentation.Tags里面添加的键名在不同Office版本(2010、2007)里会被转大写，取出的时候需要ToLower()进行比较
 ---
 
 Office低版本如2003、2007、2010中vsto的Shape的Title不能使用，否则插件无法运行
