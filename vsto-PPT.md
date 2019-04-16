@@ -24,4 +24,4 @@ PPT链接外部时有安全提示框
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/5.png?raw=true)
 
-ppt超链接指向.bat，.exe之类的文件都会有这种提示，但是类似.txt的不会，[解决办法](https://support.microsoft.com/en-us/help/925757/how-to-enable-or-disable-hyperlink-warning-messages-in-2007-office-pro)，自定义协议的解决办法对Office2010(14.0)、2013(15.0)、2016(16.0)有效，对2007(12.0)可能无效，[原因](https://support.microsoft.com/en-us/help/982301/an-update-is-available-to-enable-trust-to-user-specified-protocol-hand)
+ppt超链接指向.bat，.exe之类的文件都会有这种提示，但是类似.txt的不会，[解决办法](https://support.microsoft.com/en-us/help/925757/how-to-enable-or-disable-hyperlink-warning-messages-in-2007-office-pro)，自定义协议的解决办法对Office2010(14.0)、2013(15.0)、2016(16.0)有效，对2007(12.0)可能(如果没有安装更新)无效，[原因](https://support.microsoft.com/en-us/help/982301/an-update-is-available-to-enable-trust-to-user-specified-protocol-hand)
