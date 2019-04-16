@@ -1,6 +1,6 @@
 ppt启动后直接进入放映模式
 ---
-`C:\Program Files\Microsoft Office\Office15\POWERPNT.EXE /S 目标ppt`，更多信息见[ppt启动参数](https://support.office.com/en-us/article/command-line-switches-for-microsoft-office-products-079164cd-4ef5-4178-b235-441737deb3a6?ocmsassetID=HA010153889&CTT=1&CorrelationId=64ef14ba-f45c-4789-9cd1-b939b255a4ae&ui=en-US&rs=en-US&ad=US#ID0EAABAAA=PowerPoint,_PowerPoint_Viewer)
+`C:\Program Files\Microsoft Office\Office15\POWERPNT.EXE /S 目标ppt`，更多信息见[ppt启动参数](https://support.office.com/en-us/article/command-line-switches-for-microsoft-office-products-079164cd-4ef5-4178-b235-441737deb3a6?ocmsassetID=HA010153889&CTT=1&CorrelationId=64ef14ba-f45c-4789-9cd1-b939b255a4ae&ui=en-US&rs=en-US&ad=US#ID0EAABAAA=PowerPoint,_PowerPoint_Viewer)，[Office扩展名](https://en.wikipedia.org/wiki/List_of_Microsoft_Office_filename_extensions)
 
 vsto插件中获取集合元素下标都是从1开始，从0开始会报错
 ---
