@@ -33,4 +33,8 @@
 可能是vsto运行时版本低导致的，安装高版本的vsto运行时
 
 ---
+![]()
+没有使用VSTOInstaller安装插件，而是通过添加插件注册表项来关联插件。手动删除插件的安装文件再启动ppt会出现这个问题；如果使用VSTOInstaller安装插件则不会
+
+---
 其他资料：[雨课堂帮助中心](https://www.yuketang.cn/help?detail=3)
