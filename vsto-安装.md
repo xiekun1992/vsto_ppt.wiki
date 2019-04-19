@@ -22,6 +22,7 @@ vsto插件的安装会安装在`C:\Users\用户名\AppData\Local\Apps\2.0`下，
 
 `HKCU\Software\Microsoft\VSTO\Security\SolutionMetadata\`下有插件的描述信息
 
+只要插件安装文件不删除并且注册表项`Manifest`正确指向了`插件名.vsto`文件，即使删除了`C:\Users\用户名\AppData\Local\Apps\2.0`下的插件内容也能下次自动安装上
 
 vsto运行时安装
 ---
