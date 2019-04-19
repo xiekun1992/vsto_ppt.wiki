@@ -7,7 +7,7 @@ vsto开发依赖.netframework运行时和vsto运行时，安装vsto插件时要�
 ### vsto安装（不使用ClickOnce，生成文件之后直接使用下面方式）
 以下方式都会需要在`HKCU\Software\Microsoft\Office\PowerPoint\Addins\插件名`[详情](https://docs.microsoft.com/en-us/visualstudio/vsto/registry-entries-for-vsto-add-ins?view=vs-2019)，下写入必要的信息`Manifest`、`LoadBehavior`
 - 通过调用运行时安装（见下文）
-- 利用写注册表安装，当ppt启动时会找到该插件并执行安装（注册表`HKEY_CURRENT_USER\Software\Microsoft\Office\PowerPoint\Addins\插件名\` 中Manifest的值写入`插件名.vsto`全路径，如：`C:\Program Files (x86)\vsto\AddIn.vsto`）
+- 利用写注册表安装，需要自行写入注册表，当ppt启动时会找到该插件并执行安装（注册表`HKEY_CURRENT_USER\Software\Microsoft\Office\PowerPoint\Addins\插件名\` 中Manifest的值写入`插件名.vsto`全路径，如：`C:\Program Files (x86)\vsto\AddIn.vsto`）
 - 使用vstolocal关联，需要自行写入注册表（不会产生其他文件，注册表`HKEY_CURRENT_USER\Software\Microsoft\Office\PowerPoint\Addins\插件名\` 中Manifest的值写入`插件名.vsto`全路径加上`|vstolocal`，如：`C:\Program Files (x86)\vsto\AddIn.vsto|vstolocal`）
 
 通过`vstolocal`关联不会在`C:\Users\用户名\AppData\Local\Apps\2.0`下产生内容，安装则会，以关联的方式使用插件，插件文件位置即为注册表中Manifest所写文件同级目录（即插件安装文件），删除该目录下的文件则插件失效
