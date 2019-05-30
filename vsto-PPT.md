@@ -30,4 +30,4 @@ PPT中自定义协议无效
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/15.png?raw=true)
 
-已知该版本中自定义协议在ppt中会被调用浏览器打开
+~~已知该版本中自定义协议在ppt中会被调用浏览器打开~~，应该和环境有关
