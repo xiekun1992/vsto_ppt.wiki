@@ -6,7 +6,7 @@ ppt打开自定义链接出现下图问题
 
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/18.png?raw=true)
 
-在系统设置默认程序中重置一下默认IE浏览器即可，[其他方式](https://www.timeatlas.com/outlook-hyperlinks-fail-to-work/)
+先关闭杀毒软件，再在系统设置默认程序中重置一下默认IE浏览器（或者edge浏览器）即可，[其他方式](https://www.timeatlas.com/outlook-hyperlinks-fail-to-work/)
 
 ---
 ![](https://raw.githubusercontent.com/xiekun1992/vsto_ppt/master/screenshots/1.png)
