@@ -1,3 +1,9 @@
+---
+win10教育版 office2007启动插件在COM加载项的菜单里提示`插件加载提示未加载。加载COM加载项时出现运行错误。`
+
+通过命令行执行CasPol.exe -u -ag All_Code -url "E:\Program Files (x86)\Default Company Name\AddIn\*" FullTrust -n "<name>"即可，可能会提示安装.netframework3.5，[相关链接](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2008/zdc263t0(v=vs.90))
+
+---
 `System.InvalidCastException: 无法将类型为“System.__ComObject”的 COM 对象强制转换为接口类型“Microsoft.Office.Interop.PowerPoint._Application”。此操作失败的原因是对 IID 为“{91493442-5A91-11CF-8700-00AA0060263B}”的接口的 COM 组件调用 QueryInterface 因以下错误而失败: 加载类型库/DLL 时出错。 (异常来自 HRESULT:0x80029C4A (TYPE_E_CANTLOADLIBRARY))。`
 
 可能是由于卸载高版本office后，注册表还有残留导致，[解决办法](https://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)
