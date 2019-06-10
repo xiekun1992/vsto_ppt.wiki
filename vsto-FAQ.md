@@ -6,7 +6,7 @@ win10教育版 office2007启动插件在COM加载项的菜单里提示`插件加
 ---
 `System.InvalidCastException: 无法将类型为“System.__ComObject”的 COM 对象强制转换为接口类型“Microsoft.Office.Interop.PowerPoint._Application”。此操作失败的原因是对 IID 为“{91493442-5A91-11CF-8700-00AA0060263B}”的接口的 COM 组件调用 QueryInterface 因以下错误而失败: 加载类型库/DLL 时出错。 (异常来自 HRESULT:0x80029C4A (TYPE_E_CANTLOADLIBRARY))。`
 
-可能是由于卸载高版本office后，注册表还有残留导致，[解决办法](https://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)
+可能是由于卸载高版本office后，注册表还有残留导致，[解决办法](https://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)，[其他情况](https://www.cnblogs.com/tianshuilv/p/3529670.html?utm_source=tuicool)
 
 ---
 ppt打开自定义链接出现下图问题
