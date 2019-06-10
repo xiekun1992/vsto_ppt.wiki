@@ -17,6 +17,8 @@ ppt打开自定义链接出现下图问题
 
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/18.png?raw=true)
 
+以及有时候出现从Office链接启动自定义windows协议自动打开浏览器的情况
+
 先关闭杀毒软件，再在系统设置默认程序中重置一下默认IE浏览器（或者edge浏览器）即可，[其他方式](https://www.timeatlas.com/outlook-hyperlinks-fail-to-work/)
 
 ---
