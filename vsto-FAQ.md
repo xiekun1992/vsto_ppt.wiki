@@ -1,4 +1,11 @@
 ---
+在ppt中使用自定义windows协议打开应用程序时，如果安装了腾讯管家：
+1. 被调用的程序没有数字签名，则会被管家用浏览器打开自定义协议，可以手动关闭管家解决或者给程序签名
+2. 被调用的程序有数字签名，则工作正常
+
+360杀毒和金山毒霸中未发现该情况
+
+---
 win10教育版 office2007启动插件在COM加载项的菜单里提示`插件加载提示未加载。加载COM加载项时出现运行错误。`
 
 通过命令行执行CasPol.exe -u -ag All_Code -url "E:\Program Files (x86)\Default Company Name\AddIn\*" FullTrust -n "<name>"即可，可能会提示安装.netframework3.5，[相关链接](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2008/zdc263t0(v=vs.90))
