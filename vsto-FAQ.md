@@ -70,4 +70,4 @@ ppt打开自定义链接出现下图问题
 没有使用VSTOInstaller安装插件，而是通过添加插件注册表项`vstolocal`来关联插件。手动删除插件的安装文件再启动ppt会出现这个问题；如果使用VSTOInstaller安装插件则不会
 
 ---
-其他资料：[雨课堂帮助中心](https://www.yuketang.cn/help?detail=3)
+其他资料：[雨课堂帮助中心](https://www.yuketang.cn/help?detail=3)，[iSlide 帮助中心](https://support.islide.cc/hc/zh-cn/categories/360001448434-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
