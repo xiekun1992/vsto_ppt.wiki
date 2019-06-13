@@ -62,7 +62,7 @@ ppt打开自定义链接出现下图问题
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/11.png?raw=true)
 
-可能是vsto运行时版本低导致的，安装高版本的vsto运行时
+可能是vsto运行时版本低导致的，安装高版本的vsto运行时；或者卸载vsto运行时并重新安装
 
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/14.png?raw=true)
