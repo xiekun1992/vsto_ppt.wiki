@@ -13,7 +13,34 @@ win10教育版 office2007启动插件在COM加载项的菜单里提示`插件加
 ---
 `System.InvalidCastException: 无法将类型为“System.__ComObject”的 COM 对象强制转换为接口类型“Microsoft.Office.Interop.PowerPoint._Application”。此操作失败的原因是对 IID 为“{91493442-5A91-11CF-8700-00AA0060263B}”的接口的 COM 组件调用 QueryInterface 因以下错误而失败: 加载类型库/DLL 时出错。 (异常来自 HRESULT:0x80029C4A (TYPE_E_CANTLOADLIBRARY))。`
 
-可能是由于卸载高版本office后，注册表还有残留导致，[解决办法](https://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)，[其他情况](https://www.cnblogs.com/tianshuilv/p/3529670.html?utm_source=tuicool)。国内的软件可能会受到wps的影响，可以先安装wps再用wps的卸载程序卸载wps，然后清理注册表，再尝试office修复
+可能是由于卸载高版本office后，注册表还有残留导致，[解决办法](https://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)，[其他情况](https://www.cnblogs.com/tianshuilv/p/3529670.html?utm_source=tuicool)。~~国内的软件可能会受到wps的影响，可以先安装wps再用wps的卸载程序卸载wps，然后清理注册表，再尝试office修复~~
+
+如果是插件开发的话，应该是跨线程调用访问了UI层，比如计时器线程或者网络线程，解决办法就是切换到主线程执行UI相关的操作（比如：查询属性、调用方法）。
+
+采用winform消息机制处理线程切换，在低版本office2010、2007中不能使用`ActionEx`，因为依旧报错，用`FuncEx<T>`带返回值的方式即可。
+```C#
+public class Dispather: Form
+{
+  ......
+  public void ActionEx(Action method)
+  {
+      if (this.InvokeRequired)
+      {
+          this.Invoke(method);
+      }
+      method.DynamicInvoke();
+  }
+  public T FuncEx<T>(Func<T> method)
+  {
+      if (this.InvokeRequired)
+      {
+          return (T)this.Invoke(method);
+      }
+      return (T)method.DynamicInvoke();
+  }
+  ......
+}
+```
 
 
 ---
