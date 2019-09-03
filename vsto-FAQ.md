@@ -65,7 +65,7 @@ ppt打开自定义链接出现下图问题
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/3.png?raw=true)
 
-从控制面板里面卸载掉插件即可
+从控制面板里面卸载掉插件即可，或者删除掉注册表中`HKEY_CURRENT_USER\Software\Microsoft\VSTA\Solutions\`,`HKEY_CURRENT_USER\Software\Microsoft\VSTO\Security\Inclusion\`,`HKEY_CURRENT_USER\Software\Microsoft\VSTO\SolutionMetadata\`下的带有插件名的项和`HKEY_CURRENT_USER\Software\Microsoft\VSTO\SolutionMetadata\`项中带有插件名的值
 
 ---
 ![](https://github.com/xiekun1992/vsto_ppt/blob/master/screenshots/4.png?raw=true)
